@@ -741,3 +741,21 @@ Caused by: java.lang.IllegalArgumentException: jdbcUrl is required with driverCl
 2024-02-26T23:07:36.926+05:30  INFO 2652 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
 2024-02-26T23:07:36.975+05:30  INFO 2652 --- [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
 2024-02-26T23:07:37.068+05:30  INFO 2652 --- [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
+2024-08-05T14:47:39.034+05:30  INFO 18536 --- [main] s.a.MockDataSpringBootAppApplicationTest : Starting MockDataSpringBootAppApplicationTest using Java 19.0.1 with PID 18536 (started by kunmu in E:\IntelliJ-Repository-Latest\Spring-Security-Fundamentals-Spring-boot-3-X-X\SpringBoot-MOCK-Data-App)
+2024-08-05T14:47:39.061+05:30  INFO 18536 --- [main] s.a.MockDataSpringBootAppApplicationTest : No active profile set, falling back to 1 default profile: "default"
+2024-08-05T14:47:39.823+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-08-05T14:47:39.825+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JDBC repositories in DEFAULT mode.
+2024-08-05T14:47:39.847+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 0 JDBC repository interfaces.
+2024-08-05T14:47:39.859+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2024-08-05T14:47:39.860+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-08-05T14:47:39.869+05:30  INFO 18536 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 JPA repository interfaces.
+2024-08-05T14:47:40.811+05:30  INFO 18536 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-08-05T14:47:40.847+05:30  INFO 18536 --- [main] c.z.h.HikariDataSource                   : HikariPool-1 - Starting...
+2024-08-05T14:47:41.289+05:30  INFO 18536 --- [main] c.z.h.p.HikariPool                       : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3041beb3
+2024-08-05T14:47:41.291+05:30  INFO 18536 --- [main] c.z.h.HikariDataSource                   : HikariPool-1 - Start completed.
+2024-08-05T14:47:41.765+05:30  INFO 18536 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-08-05T14:47:41.924+05:30  WARN 18536 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-08-05T14:47:42.833+05:30  INFO 18536 --- [main] s.a.MockDataSpringBootAppApplicationTest : Started MockDataSpringBootAppApplicationTest in 4.233 seconds (process running for 5.645)
+2024-08-05T14:47:43.562+05:30  INFO 18536 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-08-05T14:47:43.565+05:30  INFO 18536 --- [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown initiated...
+2024-08-05T14:47:43.575+05:30  INFO 18536 --- [SpringApplicationShutdownHook] c.z.h.HikariDataSource                   : HikariPool-1 - Shutdown completed.
