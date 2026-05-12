@@ -32,8 +32,7 @@ public class MyWebSecurityConfig {
 
     @Bean
     public AuthenticationManager authenticationManager() {
-        DaoAuthenticationProvider provider = new DaoAuthenticationProvider();
-        provider.setUserDetailsService(userDetailsServicesImpl);
+        DaoAuthenticationProvider provider = new DaoAuthenticationProvider(userDetailsServicesImpl);
         provider.setPasswordEncoder(passwordEncoder);
         return new ProviderManager(provider);
     }
