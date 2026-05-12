@@ -6,28 +6,25 @@ import com.sid.tutorials.spring.boot3.security.app.mockdata.MockDataPrep;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
-import org.springframework.http.HttpMethod;
 import org.springframework.security.test.context.support.WithMockUser;
 import org.springframework.test.web.servlet.MockMvc;
-
-import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
-import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
-import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 import java.io.IOException;
 import java.util.List;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.csrf;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.content;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
 
 /**
  * @author kunmu On 28-02-2024
+ * However, I discovered that in Spring Boot 4.0.6, the recommended approach is to replace @AutoConfigureMockMvc
+ * with the webEnvironment parameter in @SpringBootTest.
+ * webEnvironment = SpringBootTest.WebEnvironment.MOCK
  */
-@SpringBootTest(classes = Section09SecurityTesting.class)
-@AutoConfigureMockMvc
+@SpringBootTest(classes = Section09SecurityTesting.class, webEnvironment = SpringBootTest.WebEnvironment.MOCK)
 class Section09SecurityTestingTest {
     @Autowired
     private MockDataPrep mockDataPrep;
@@ -84,11 +81,12 @@ class Section09SecurityTestingTest {
     public void testGetCouponWithoutAuthCSRFForbidden() throws Exception {
         mockMvc.perform(get("/couponapi/getcoupon/NEWYEAR")).andExpect(status().isOk());
     }
+
     @Test
     @WithMockUser(roles = {"USER"})
     public void testGetCouponWithoutAuthCSRF() throws Exception {
         mockMvc.perform(get("/couponapi/getcoupon/NEWYEAR")
-                .with(csrf().asHeader()))
+                        .with(csrf().asHeader()))
                 .andExpect(status().isOk())
                 .andExpect(content().string("{\"id\":1,\"code\":\"NEWYEAR\",\"discount\":20.00,\"expDate\":\"22062024\"}"));
     }

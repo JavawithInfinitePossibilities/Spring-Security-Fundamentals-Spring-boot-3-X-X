@@ -15,8 +15,6 @@
 
     <properties>
         <Project.name>Section-05-Secure-REST-API-ProductServices</Project.name>
-        <maven.compiler.source>19</maven.compiler.source>
-        <maven.compiler.target>19</maven.compiler.target>
         <start-class>com.sid.tutorials.spring.boot3.security.app.Section05SecureRESTAPIProductServices
         </start-class>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>

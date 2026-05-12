@@ -6,7 +6,6 @@ import com.sid.tutorials.spring.boot3.security.app.mockdata.MockDataPrep;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.security.test.context.support.WithMockUser;
 import org.springframework.test.web.servlet.MockMvc;
@@ -23,8 +22,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 /**
  * @author kunmu On 29-02-2024
  */
-@SpringBootTest(classes = Section10MethodLevelSecurity.class)
-@AutoConfigureMockMvc
+@SpringBootTest(classes = Section10MethodLevelSecurity.class, webEnvironment = SpringBootTest.WebEnvironment.MOCK)
 class Section10MethodLevelSecurityTest {
     @Autowired
     private MockDataPrep mockDataPrep;

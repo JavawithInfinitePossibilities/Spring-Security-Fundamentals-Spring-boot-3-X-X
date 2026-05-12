@@ -13,8 +13,6 @@
 
     <properties>
         <Project.name>Section-01-Introduction-Spring-Security</Project.name>
-        <maven.compiler.source>19</maven.compiler.source>
-        <maven.compiler.target>19</maven.compiler.target>
         <start-class>com.sid.tutorials.spring.boot3.security.app.Section01IntroductionSpringSecurity</start-class>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
